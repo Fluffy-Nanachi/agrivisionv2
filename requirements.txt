@@ -1,0 +1,10 @@
+customtkinter
+opencv-python
+pillow
+torch
+torchvision
+numpy
+pandas
+joblib
+scikit-learn
+reportlab
